@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lingote-black: #0F0F0F;
+  --color-lingote-dark: #1A1A1A;
+  --color-lingote-gold: #D4AF37;
+  --color-lingote-gold-light: #F3CF7A;
+
+  --background-image-gold-gradient: linear-gradient(135deg, #D4AF37 0%, #F3CF7A 50%, #D4AF37 100%);
+  
+  --animate-progress: progress linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes progress {
+    0% { width: 0%; }
+    100% { width: 100%; }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-lingote-black);
+    color: white;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+}
+
+/* Scrollbar invisible para el board */
+::-webkit-scrollbar {
+  display: none;
+}
